@@ -20,5 +20,3 @@ cover:
   <img src="jpgu201802.jpg" alt="ポスター会場" style="display:block; margin:auto; width:70%;">
   <figcaption>ポスター会場。手前には各企業のブース、奥にはポスターが展示してあります。</figcaption>
 </figure>
-
-2026-06-04: テスト中
